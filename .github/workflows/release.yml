@@ -438,14 +438,14 @@ jobs:
           done
 
       - name: Upload binaries (compressed)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: binaries-${{ matrix.target }}
           path: artifacts/
           compression-level: 0
 
       - name: Upload cargo timings
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: cargo-timings-${{ matrix.target }}
           path: code-rs/target/cargo-timings/*.html
